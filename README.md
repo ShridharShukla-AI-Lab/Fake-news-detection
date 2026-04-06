@@ -1,4 +1,4 @@
-# Fake-news-detection
+# fake-news-detection
 Fake news detection (NLP project)
 
 
